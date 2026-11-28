@@ -1,0 +1,1 @@
+const i=new Intl.PluralRules("ru");function s(r,u,e,t){if(!Number.isFinite(r))return t;if(!Number.isInteger(r))return e;const a=Math.abs(Math.trunc(r)),n=i.select(a);return n==="one"?u:n==="few"?e:t}function l(r){return`${r} ${s(r,"аят","аята","аятов")}`}function f(r){return`${r} ${s(r,"шаг","шага","шагов")}`}export{l as a,s as p,f as s};
