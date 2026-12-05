@@ -15,13 +15,13 @@
     "arabic": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
     "translation": "Горе в тот день считающим истину ложью!",
     "translit": "Вайлюн явма’изин ли-ль-муказзиби́н",
-    "freq": "10 раз в 30-м Джузе",
+    "freq": "10 раз в 29-м Джузе",
     "category": "фразы",
-    "notes": "Главный рефрен Суры 77 (Аль-Мурсалят)",
+    "notes": "Главный рефрен Суры 77 (Аль-Мурсалят, 29-й Джуз)",
     "audio": "audio/phrase_waylun.mp3",
     "id": "w_002_phrase_waylun",
     "coverageWeight": 0.25,
-    "ayahRef": "83:10"
+    "ayahRef": "77:15"
   },
   {
     "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
@@ -161,7 +161,7 @@
     "translit": "Ля́ иля́ха илля́ Ху́ва",
     "freq": "~30 раз",
     "category": "фразы",
-    "notes": "Аят аль-Курси (2:255)",
+    "notes": "Начало Аята аль-Курси (2:255) и Суры 3:2",
     "audio": "audio/phrase_la_ilaha_illa_huwa.m4a",
     "id": "w_014_phrase_la_ilaha_illa_huwa",
     "coverageWeight": 0.25,
@@ -309,7 +309,7 @@
     "audio": "audio/word_min.mp3",
     "id": "w_026_word_min",
     "coverageWeight": 4.277,
-    "ayahRef": "113:2"
+    "ayahRef": "70:3"
   },
   {
     "arabic": "فِي",
@@ -321,7 +321,7 @@
     "audio": "audio/word_fi.mp3",
     "id": "w_027_word_fi",
     "coverageWeight": 1.622,
-    "ayahRef": "114:5"
+    "ayahRef": "51:20"
   },
   {
     "arabic": "مَا",
@@ -333,7 +333,7 @@
     "audio": "audio/word_ma.mp3",
     "id": "w_028_word_ma",
     "coverageWeight": 2.804,
-    "ayahRef": "113:2"
+    "ayahRef": "16:96"
   },
   {
     "arabic": "لَا",
@@ -345,7 +345,7 @@
     "audio": "audio/word_la.mp3",
     "id": "w_029_word_la",
     "coverageWeight": 2.149,
-    "ayahRef": "84:20"
+    "ayahRef": "37:35"
   },
   {
     "arabic": "إِنَّ",
@@ -357,7 +357,7 @@
     "audio": "audio/word_inna.mp3",
     "id": "w_030_word_inna",
     "coverageWeight": 3.161,
-    "ayahRef": "80:2"
+    "ayahRef": "9:40"
   },
   {
     "arabic": "أَنَّ",
@@ -369,7 +369,7 @@
     "audio": "audio/word_anna.mp3",
     "id": "w_031_word_anna",
     "coverageWeight": 3.161,
-    "ayahRef": "80:2"
+    "ayahRef": "48:21"
   },
   {
     "arabic": "عَلَىٰ",
@@ -381,7 +381,7 @@
     "audio": "audio/word_w_032_prt.mp3",
     "id": "w_032_prt",
     "coverageWeight": 0.963,
-    "ayahRef": "83:23"
+    "ayahRef": "14:20"
   },
   {
     "arabic": "إِلَىٰ",
@@ -393,7 +393,7 @@
     "audio": "audio/word_w_033_prt.mp3",
     "id": "w_033_prt",
     "coverageWeight": 0.599,
-    "ayahRef": "79:44"
+    "ayahRef": "11:4"
   },
   {
     "arabic": "الَّذِي",
@@ -405,7 +405,7 @@
     "audio": "audio/word_allazi.mp3",
     "id": "w_034_word_allazi",
     "coverageWeight": 0.418,
-    "ayahRef": "114:5"
+    "ayahRef": "87:2"
   },
   {
     "arabic": "الَّذِينَ",
@@ -417,7 +417,7 @@
     "audio": "audio/word_w_035_prt.mp3",
     "id": "w_035_prt",
     "coverageWeight": 1.395,
-    "ayahRef": "1:7"
+    "ayahRef": "10:63"
   },
   {
     "arabic": "ذَٰلِكَ",
@@ -429,7 +429,7 @@
     "audio": "audio/word_w_036_prt.mp3",
     "id": "w_036_prt",
     "coverageWeight": 0.497,
-    "ayahRef": "100:7"
+    "ayahRef": "2:2"
   },
   {
     "arabic": "هَٰذَا",
@@ -441,7 +441,7 @@
     "audio": "audio/word_w_037_prt.mp3",
     "id": "w_037_prt",
     "coverageWeight": 0.287,
-    "ayahRef": "106:3"
+    "ayahRef": "3:138"
   },
   {
     "arabic": "هُوَ",
@@ -465,7 +465,7 @@
     "audio": "audio/word_w_039_prt.mp3",
     "id": "w_039_prt",
     "coverageWeight": 1.105,
-    "ayahRef": "79:14"
+    "ayahRef": "23:102"
   },
   {
     "arabic": "أَنْتَ",
@@ -477,7 +477,7 @@
     "audio": "audio/word_w_040_prt.mp3",
     "id": "w_040_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "79:43"
+    "ayahRef": "2:128"
   },
   {
     "arabic": "أَنْتُمْ",
@@ -489,7 +489,7 @@
     "audio": "audio/word_w_041_prt.mp3",
     "id": "w_041_prt",
     "coverageWeight": 0.159,
-    "ayahRef": "109:3"
+    "ayahRef": "2:42"
   },
   {
     "arabic": "نَحْنُ",
@@ -501,7 +501,7 @@
     "audio": "audio/word_w_042_prt.mp3",
     "id": "w_042_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "56:67"
+    "ayahRef": "18:13"
   },
   {
     "arabic": "إِلَّا",
@@ -513,7 +513,7 @@
     "audio": "audio/word_w_043_prt.mp3",
     "id": "w_043_prt",
     "coverageWeight": 0.988,
-    "ayahRef": "78:25"
+    "ayahRef": "37:35"
   },
   {
     "arabic": "أَوْ",
@@ -521,7 +521,7 @@
     "translit": "ау",
     "freq": "~280 раз",
     "category": "частицы/союзы/предлоги",
-    "notes": "خَوْفٍ أَوْ طَمَعٍ",
+    "notes": "أَوْ أَمَرَ بِالتَّقْوَىٰ (или повелевает богобоязненность)",
     "audio": "audio/word_w_044_prt.mp3",
     "id": "w_044_prt",
     "coverageWeight": 0.362,
@@ -537,7 +537,7 @@
     "audio": "audio/word_w_045_prt.mp3",
     "id": "w_045_prt",
     "coverageWeight": 0.168,
-    "ayahRef": "80:5"
+    "ayahRef": "54:44"
   },
   {
     "arabic": "ثُمَّ",
@@ -549,7 +549,7 @@
     "audio": "audio/word_w_046_prt.mp3",
     "id": "w_046_prt",
     "coverageWeight": 0.44,
-    "ayahRef": "79:22"
+    "ayahRef": "41:11"
   },
   {
     "arabic": "إِذْ",
@@ -561,7 +561,7 @@
     "audio": "audio/word_w_047_prt.mp3",
     "id": "w_047_prt",
     "coverageWeight": 0.309,
-    "ayahRef": "113:3"
+    "ayahRef": "15:28"
   },
   {
     "arabic": "إِذَا",
@@ -573,7 +573,7 @@
     "audio": "audio/word_w_048_prt.mp3",
     "id": "w_048_prt",
     "coverageWeight": 0.571,
-    "ayahRef": "113:3"
+    "ayahRef": "110:1"
   },
   {
     "arabic": "إِنْ",
@@ -585,7 +585,7 @@
     "audio": "audio/word_w_049_prt.mp3",
     "id": "w_049_prt",
     "coverageWeight": 3.161,
-    "ayahRef": "80:2"
+    "ayahRef": "56:87"
   },
   {
     "arabic": "لَوْ",
@@ -597,7 +597,7 @@
     "audio": "audio/word_w_050_prt.mp3",
     "id": "w_050_prt",
     "coverageWeight": 0.249,
-    "ayahRef": "102:5"
+    "ayahRef": "68:33"
   },
   {
     "arabic": "بَلْ",
@@ -609,7 +609,7 @@
     "audio": "audio/word_w_051_prt.mp3",
     "id": "w_051_prt",
     "coverageWeight": 0.164,
-    "ayahRef": "85:21"
+    "ayahRef": "87:16"
   },
   {
     "arabic": "حَتَّىٰ",
@@ -621,7 +621,7 @@
     "audio": "audio/word_w_052_prt.mp3",
     "id": "w_052_prt",
     "coverageWeight": 0.183,
-    "ayahRef": "102:2"
+    "ayahRef": "97:5"
   },
   {
     "arabic": "عَنْ",
@@ -633,7 +633,7 @@
     "audio": "audio/word_w_053_prt.mp3",
     "id": "w_053_prt",
     "coverageWeight": 0.297,
-    "ayahRef": "78:2"
+    "ayahRef": "98:8"
   },
   {
     "arabic": "مَعَ",
@@ -645,7 +645,7 @@
     "audio": "audio/word_w_054_prt.mp3",
     "id": "w_054_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "94:6"
+    "ayahRef": "9:40"
   },
   {
     "arabic": "بَيْنَ",
@@ -657,7 +657,7 @@
     "audio": "audio/word_w_055_prt.mp3",
     "id": "w_055_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "86:7"
+    "ayahRef": "20:110"
   },
   {
     "arabic": "قَبْلَ",
@@ -669,7 +669,7 @@
     "audio": "audio/word_w_056_prt.mp3",
     "id": "w_056_prt",
     "coverageWeight": 0.155,
-    "ayahRef": "56:45"
+    "ayahRef": "5:102"
   },
   {
     "arabic": "بَعْدَ",
@@ -681,7 +681,7 @@
     "audio": "audio/word_w_057_prt.mp3",
     "id": "w_057_prt",
     "coverageWeight": 0.19,
-    "ayahRef": "95:7"
+    "ayahRef": "29:63"
   },
   {
     "arabic": "عِندَ",
@@ -693,7 +693,7 @@
     "audio": "audio/word_w_058_prt.mp3",
     "id": "w_058_prt",
     "coverageWeight": 0.16,
-    "ayahRef": "81:20"
+    "ayahRef": "61:3"
   },
   {
     "arabic": "دُونَ",
@@ -717,7 +717,7 @@
     "audio": "audio/word_w_060_prt.mp3",
     "id": "w_060_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "44:25"
+    "ayahRef": "2:13"
   },
   {
     "arabic": "كَيْفَ",
@@ -729,7 +729,7 @@
     "audio": "audio/word_w_061_prt.mp3",
     "id": "w_061_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "88:20"
+    "ayahRef": "89:6"
   },
   {
     "arabic": "أَيْنَ",
@@ -741,7 +741,7 @@
     "audio": "audio/word_w_062_prt.mp3",
     "id": "w_062_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "79:42"
+    "ayahRef": "81:26"
   },
   {
     "arabic": "مَتَىٰ",
@@ -753,7 +753,7 @@
     "audio": "audio/word_w_063_prt.mp3",
     "id": "w_063_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "10:48"
+    "ayahRef": "2:214"
   },
   {
     "arabic": "كَلَّا",
@@ -765,7 +765,7 @@
     "audio": "audio/word_w_064_prt.mp3",
     "id": "w_064_prt",
     "coverageWeight": 0.15,
-    "ayahRef": "78:4"
+    "ayahRef": "102:3"
   },
   {
     "arabic": "نَعَمْ",
@@ -801,7 +801,7 @@
     "audio": "audio/word_kana.mp3",
     "id": "w_067_word_kana",
     "coverageWeight": 0.557,
-    "ayahRef": "79:11"
+    "ayahRef": "4:111"
   },
   {
     "arabic": "آمَنَ",
@@ -813,7 +813,7 @@
     "audio": "audio/word_amana.mp3",
     "id": "w_068_word_amana",
     "coverageWeight": 0.15,
-    "ayahRef": "67:21"
+    "ayahRef": "2:285"
   },
   {
     "arabic": "عَلِمَ",
@@ -825,7 +825,7 @@
     "audio": "audio/word_w_069_vrb.mp3",
     "id": "w_069_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "96:4"
+    "ayahRef": "2:235"
   },
   {
     "arabic": "جَعَلَ",
@@ -837,7 +837,7 @@
     "audio": "audio/word_w_070_vrb.mp3",
     "id": "w_070_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "71:19"
+    "ayahRef": "2:22"
   },
   {
     "arabic": "جَاءَ",
@@ -861,7 +861,7 @@
     "audio": "audio/word_w_072_vrb.mp3",
     "id": "w_072_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "25:23"
+    "ayahRef": "25:71"
   },
   {
     "arabic": "آتَى",
@@ -873,7 +873,7 @@
     "audio": "audio/word_w_073_vrb.mp3",
     "id": "w_073_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "26:89"
+    "ayahRef": "2:177"
   },
   {
     "arabic": "رَأَى",
@@ -885,7 +885,7 @@
     "audio": "audio/word_w_074_vrb.mp3",
     "id": "w_074_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "53:11"
+    "ayahRef": "25:45"
   },
   {
     "arabic": "أَتَى",
@@ -897,7 +897,7 @@
     "audio": "audio/word_w_075_vrb.mp3",
     "id": "w_075_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "26:89"
+    "ayahRef": "16:1"
   },
   {
     "arabic": "شَاءَ",
@@ -909,7 +909,7 @@
     "audio": "audio/word_w_076_vrb.mp3",
     "id": "w_076_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "80:12"
+    "ayahRef": "18:69"
   },
   {
     "arabic": "خَلَقَ",
@@ -921,7 +921,7 @@
     "audio": "audio/word_khalaq.mp3",
     "id": "w_077_word_khalaq",
     "coverageWeight": 0.158,
-    "ayahRef": "113:2"
+    "ayahRef": "96:2"
   },
   {
     "arabic": "أَنْزَلَ",
@@ -933,7 +933,7 @@
     "audio": "audio/word_w_078_vrb.mp3",
     "id": "w_078_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "47:9"
+    "ayahRef": "16:10"
   },
   {
     "arabic": "كَذَّبَ",
@@ -945,7 +945,7 @@
     "audio": "audio/word_w_079_vrb.mp3",
     "id": "w_079_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "92:16"
+    "ayahRef": "50:12"
   },
   {
     "arabic": "دَعَا",
@@ -957,7 +957,7 @@
     "audio": "audio/word_w_080_vrb.mp3",
     "id": "w_080_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "52:13"
+    "ayahRef": "16:125"
   },
   {
     "arabic": "اتَّقَى",
@@ -969,7 +969,7 @@
     "audio": "audio/word_w_081_vrb.mp3",
     "id": "w_081_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "7:35"
+    "ayahRef": "3:102"
   },
   {
     "arabic": "هَدَى",
@@ -981,7 +981,7 @@
     "audio": "audio/word_w_082_vrb.mp3",
     "id": "w_082_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "27:2"
+    "ayahRef": "1:6"
   },
   {
     "arabic": "أَرَادَ",
@@ -1005,7 +1005,7 @@
     "audio": "audio/word_w_084_vrb.mp3",
     "id": "w_084_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "88:23"
+    "ayahRef": "21:109"
   },
   {
     "arabic": "ظَلَمَ",
@@ -1017,7 +1017,7 @@
     "audio": "audio/word_w_085_vrb.mp3",
     "id": "w_085_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "20:111"
+    "ayahRef": "43:76"
   },
   {
     "arabic": "وَجَدَ",
@@ -1029,7 +1029,7 @@
     "audio": "audio/word_w_086_vrb.mp3",
     "id": "w_086_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "12:75"
+    "ayahRef": "93:7"
   },
   {
     "arabic": "أَرْسَلَ",
@@ -1041,7 +1041,7 @@
     "audio": "audio/word_w_087_vrb.mp3",
     "id": "w_087_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "26:17"
+    "ayahRef": "48:8"
   },
   {
     "arabic": "نَزَّلَ",
@@ -1053,7 +1053,7 @@
     "audio": "audio/word_w_088_vrb.mp3",
     "id": "w_088_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "26:193"
+    "ayahRef": "3:3"
   },
   {
     "arabic": "ذَكَرَ",
@@ -1065,7 +1065,7 @@
     "audio": "audio/word_w_089_vrb.mp3",
     "id": "w_089_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "81:27"
+    "ayahRef": "7:205"
   },
   {
     "arabic": "خَافَ",
@@ -1077,7 +1077,7 @@
     "audio": "audio/word_w_090_vrb.mp3",
     "id": "w_090_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "79:40"
+    "ayahRef": "29:33"
   },
   {
     "arabic": "سَمِعَ",
@@ -1089,7 +1089,7 @@
     "audio": "audio/word_w_091_vrb.mp3",
     "id": "w_091_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "18:101"
+    "ayahRef": "24:51"
   },
   {
     "arabic": "غَفَرَ",
@@ -1101,7 +1101,7 @@
     "audio": "audio/word_w_092_vrb.mp3",
     "id": "w_092_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "36:27"
+    "ayahRef": "23:118"
   },
   {
     "arabic": "رَزَقَ",
@@ -1113,7 +1113,7 @@
     "audio": "audio/word_w_093_vrb.mp3",
     "id": "w_093_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "37:41"
+    "ayahRef": "8:3"
   },
   {
     "arabic": "عَبَدَ",
@@ -1125,7 +1125,7 @@
     "audio": "audio/word_w_094_vrb.mp3",
     "id": "w_094_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "96:10"
+    "ayahRef": "1:5"
   },
   {
     "arabic": "صَبَرَ",
@@ -1137,7 +1137,7 @@
     "audio": "audio/word_w_095_vrb.mp3",
     "id": "w_095_vrb",
     "coverageWeight": 0.15,
-    "ayahRef": "70:5"
+    "ayahRef": "31:17"
   },
   {
     "arabic": "اللَّه",
@@ -1149,7 +1149,7 @@
     "audio": "audio/word_allah.mp3",
     "id": "w_096_word_allah",
     "coverageWeight": 3.837,
-    "ayahRef": "112:2"
+    "ayahRef": "112:1"
   },
   {
     "arabic": "رَبّ",
@@ -1173,7 +1173,7 @@
     "audio": "audio/word_nas.mp3",
     "id": "w_098_word_nas",
     "coverageWeight": 0.311,
-    "ayahRef": "114:2"
+    "ayahRef": "114:1"
   },
   {
     "arabic": "إِنسَان",
@@ -1185,7 +1185,7 @@
     "audio": "audio/word_insan.mp3",
     "id": "w_099_word_insan",
     "coverageWeight": 0.15,
-    "ayahRef": "17:13"
+    "ayahRef": "96:2"
   },
   {
     "arabic": "أَرْض",
@@ -1197,7 +1197,7 @@
     "audio": "audio/word_w_100_noun.mp3",
     "id": "w_100_noun",
     "coverageWeight": 0.581,
-    "ayahRef": "12:9"
+    "ayahRef": "78:6"
   },
   {
     "arabic": "سَمَاء / سَمَاوَات",
@@ -1209,7 +1209,7 @@
     "audio": "audio/word_w_101_noun.mp3",
     "id": "w_101_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "41:12"
+    "ayahRef": "85:1"
   },
   {
     "arabic": "يَوْم",
@@ -1233,7 +1233,7 @@
     "audio": "audio/word_w_103_noun.mp3",
     "id": "w_103_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "55:31"
+    "ayahRef": "31:2"
   },
   {
     "arabic": "كِتَاب",
@@ -1245,7 +1245,7 @@
     "audio": "audio/word_w_104_noun.mp3",
     "id": "w_104_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "83:9"
+    "ayahRef": "2:2"
   },
   {
     "arabic": "عَذَاب",
@@ -1257,7 +1257,7 @@
     "audio": "audio/word_w_105_noun.mp3",
     "id": "w_105_noun",
     "coverageWeight": 0.336,
-    "ayahRef": "89:13"
+    "ayahRef": "84:24"
   },
   {
     "arabic": "نَفْس / أَنفُس",
@@ -1269,7 +1269,7 @@
     "audio": "audio/word_w_106_noun.mp3",
     "id": "w_106_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "81:14"
+    "ayahRef": "29:57"
   },
   {
     "arabic": "قَوْم",
@@ -1281,7 +1281,7 @@
     "audio": "audio/word_w_107_noun.mp3",
     "id": "w_107_noun",
     "coverageWeight": 0.266,
-    "ayahRef": "15:62"
+    "ayahRef": "26:105"
   },
   {
     "arabic": "شَيْء",
@@ -1293,7 +1293,7 @@
     "audio": "audio/word_w_108_noun.mp3",
     "id": "w_108_noun",
     "coverageWeight": 0.26,
-    "ayahRef": "80:18"
+    "ayahRef": "11:4"
   },
   {
     "arabic": "رَسُول / رُسُل",
@@ -1305,7 +1305,7 @@
     "audio": "audio/word_w_109_noun.mp3",
     "id": "w_109_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "81:19"
+    "ayahRef": "48:29"
   },
   {
     "arabic": "حَقّ",
@@ -1317,7 +1317,7 @@
     "audio": "audio/word_w_110_noun.mp3",
     "id": "w_110_noun",
     "coverageWeight": 0.305,
-    "ayahRef": "56:95"
+    "ayahRef": "103:3"
   },
   {
     "arabic": "قَلْب / قُلُوب",
@@ -1329,7 +1329,7 @@
     "audio": "audio/word_w_111_noun.mp3",
     "id": "w_111_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "50:37"
+    "ayahRef": "13:28"
   },
   {
     "arabic": "مَال / أَمْوَال",
@@ -1341,7 +1341,7 @@
     "audio": "audio/word_w_112_noun.mp3",
     "id": "w_112_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "90:6"
+    "ayahRef": "18:46"
   },
   {
     "arabic": "عِلْم",
@@ -1353,7 +1353,7 @@
     "audio": "audio/word_w_113_noun.mp3",
     "id": "w_113_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "96:4"
+    "ayahRef": "20:114"
   },
   {
     "arabic": "نُور",
@@ -1365,7 +1365,7 @@
     "audio": "audio/word_w_114_noun.mp3",
     "id": "w_114_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "71:16"
+    "ayahRef": "24:35"
   },
   {
     "arabic": "نَار",
@@ -1377,7 +1377,7 @@
     "audio": "audio/word_w_115_noun.mp3",
     "id": "w_115_noun",
     "coverageWeight": 0.161,
-    "ayahRef": "101:11"
+    "ayahRef": "2:24"
   },
   {
     "arabic": "جَنَّة / جَنَّات",
@@ -1389,7 +1389,7 @@
     "audio": "audio/word_w_116_noun.mp3",
     "id": "w_116_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "88:10"
+    "ayahRef": "16:32"
   },
   {
     "arabic": "دُنْيَا",
@@ -1413,7 +1413,7 @@
     "audio": "audio/word_w_118_noun.mp3",
     "id": "w_118_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "93:4"
+    "ayahRef": "87:17"
   },
   {
     "arabic": "شَمْس",
@@ -1425,7 +1425,7 @@
     "audio": "audio/word_w_119_noun.mp3",
     "id": "w_119_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "76:13"
+    "ayahRef": "91:1"
   },
   {
     "arabic": "قَمَر",
@@ -1437,7 +1437,7 @@
     "audio": "audio/word_w_120_noun.mp3",
     "id": "w_120_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "84:18"
+    "ayahRef": "91:2"
   },
   {
     "arabic": "لَيْل",
@@ -1449,7 +1449,7 @@
     "audio": "audio/word_w_121_noun.mp3",
     "id": "w_121_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "44:23"
+    "ayahRef": "92:1"
   },
   {
     "arabic": "نَهَار",
@@ -1461,7 +1461,7 @@
     "audio": "audio/word_w_122_noun.mp3",
     "id": "w_122_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "18:33"
+    "ayahRef": "91:3"
   },
   {
     "arabic": "مَاء",
@@ -1473,7 +1473,7 @@
     "audio": "audio/word_w_123_noun.mp3",
     "id": "w_123_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "86:6"
+    "ayahRef": "21:30"
   },
   {
     "arabic": "عَبْد / عِبَاد",
@@ -1485,7 +1485,7 @@
     "audio": "audio/word_w_124_noun.mp3",
     "id": "w_124_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "96:10"
+    "ayahRef": "17:1"
   },
   {
     "arabic": "مَلَك / مَلَائِكَة",
@@ -1497,7 +1497,7 @@
     "audio": "audio/word_w_125_noun.mp3",
     "id": "w_125_noun",
     "coverageWeight": 0.25,
-    "ayahRef": "114:2"
+    "ayahRef": "97:4"
   },
   {
     "arabic": "شَرّ",
@@ -1521,7 +1521,7 @@
     "audio": "audio/word_w_127_noun.mp3",
     "id": "w_127_noun",
     "coverageWeight": 0.179,
-    "ayahRef": "87:17"
+    "ayahRef": "99:7"
   },
   {
     "arabic": "أَحَد",
@@ -1557,6 +1557,6 @@
     "audio": "audio/word_w_130_noun.mp3",
     "id": "w_130_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "1:7"
+    "ayahRef": "1:6"
   }
 ]
