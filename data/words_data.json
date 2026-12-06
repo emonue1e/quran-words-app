@@ -8,19 +8,19 @@
     "notes": "Рекордсмен Корана по повторам (Сура 55)",
     "audio": "audio/phrase_al_ala.mp3",
     "id": "w_001_phrase_al_ala",
-    "coverageWeight": 0.16,
+    "coverageWeight": 0.04,
     "ayahRef": "55:13"
   },
   {
     "arabic": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
     "translation": "Горе в тот день считающим истину ложью!",
-    "translit": "Вайлюн явма’изин ли-ль-муказзиби́н",
+    "translit": "Вайлюй-явма’изи-ль-муказзиби́н",
     "freq": "10 раз в 29-м Джузе",
     "category": "фразы",
     "notes": "Главный рефрен Суры 77 (Аль-Мурсалят, 29-й Джуз)",
     "audio": "audio/phrase_waylun.mp3",
     "id": "w_002_phrase_waylun",
-    "coverageWeight": 0.05,
+    "coverageWeight": 0.01,
     "ayahRef": "77:15"
   },
   {
@@ -32,7 +32,7 @@
     "notes": "Начало каждой суры (кроме 9-й)",
     "audio": "audio/phrase_bismillah.m4a",
     "id": "w_003_phrase_bismillah",
-    "coverageWeight": 0.59,
+    "coverageWeight": 0.15,
     "ayahRef": "1:1"
   },
   {
@@ -44,7 +44,7 @@
     "notes": "Главная благодарность в Коране",
     "audio": "audio/phrase_alhamdu.m4a",
     "id": "w_004_phrase_alhamdu",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.01,
     "ayahRef": "1:2"
   },
   {
@@ -56,7 +56,7 @@
     "notes": "Самое частое обращение к верующим",
     "audio": "audio/phrase_ya_ayyuha_llazina_amanu.m4a",
     "id": "w_005_phrase_ya_ayyuha_llazina_amanu",
-    "coverageWeight": 0.46,
+    "coverageWeight": 0.11,
     "ayahRef": "2:153"
   },
   {
@@ -68,19 +68,19 @@
     "notes": "Формула абсолютного Всемогущества",
     "audio": "audio/phrase_qadir.m4a",
     "id": "w_006_phrase_qadir",
-    "coverageWeight": 0.27,
+    "coverageWeight": 0.05,
     "ayahRef": "2:20"
   },
   {
     "arabic": "وَهُوَ الْعَزِيزُ الْحَكِيمُ",
     "translation": "И Он — Могущественный, Мудрый",
     "translit": "Ва ху́ва-ль-ʻАзи́зу-ль-Хаки́м",
-    "freq": "47 раз!",
+    "freq": "12 раз",
     "category": "фразы",
     "notes": "Частое завершение аятов",
     "audio": "audio/phrase_wa_huwa_al_azizu_al_hakim.m4a",
     "id": "w_007_phrase_wa_huwa_al_azizu_al_hakim",
-    "coverageWeight": 0.18,
+    "coverageWeight": 0.02,
     "ayahRef": "31:9"
   },
   {
@@ -92,7 +92,7 @@
     "notes": "Ключевая формула спасения",
     "audio": "audio/phrase_allazina_amanu_wa_amilu.m4a",
     "id": "w_008_phrase_allazina_amanu_wa_amilu",
-    "coverageWeight": 0.26,
+    "coverageWeight": 0.06,
     "ayahRef": "103:3"
   },
   {
@@ -104,19 +104,19 @@
     "notes": "Главное описание Рая",
     "audio": "audio/phrase_jannatin_tajri.m4a",
     "id": "w_009_phrase_jannatin_tajri",
-    "coverageWeight": 0.26,
-    "ayahRef": "85:11"
+    "coverageWeight": 0.05,
+    "ayahRef": "2:25"
   },
   {
     "arabic": "إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ",
     "translation": "Поистине, Аллах — Прощающий, Милосердный",
-    "translit": "Инна-Лла́ха Гафу́рун Рахи́м",
+    "translit": "Инна-Лла́ха Гафу́ру-р-Рахи́м",
     "freq": ">70 раз!",
     "category": "фразы",
     "notes": "Концовка аятов прощения",
     "audio": "audio/phrase_inna_llaha_ghafurun_rahim.m4a",
     "id": "w_010_phrase_inna_llaha_ghafurun_rahim",
-    "coverageWeight": 0.36,
+    "coverageWeight": 0.09,
     "ayahRef": "8:69"
   },
   {
@@ -128,7 +128,7 @@
     "notes": "Слышит мольбы и намерения",
     "audio": "audio/phrase_inna_llaha_samiun_alim.m4a",
     "id": "w_011_phrase_inna_llaha_samiun_alim",
-    "coverageWeight": 0.17,
+    "coverageWeight": 0.04,
     "ayahRef": "2:181"
   },
   {
@@ -140,7 +140,7 @@
     "notes": "Напоминание о всеведении Творца",
     "audio": "audio/phrase_wallahu_bima_tamaluna_basir.m4a",
     "id": "w_012_phrase_wallahu_bima_tamaluna_basir",
-    "coverageWeight": 0.1,
+    "coverageWeight": 0.03,
     "ayahRef": "64:2"
   },
   {
@@ -152,7 +152,7 @@
     "notes": "Законы и мудрость мироздания",
     "audio": "audio/phrase_wa_kana_llahu_aliman_hakima.m4a",
     "id": "w_013_phrase_wa_kana_llahu_aliman_hakima",
-    "coverageWeight": 0.06,
+    "coverageWeight": 0.02,
     "ayahRef": "4:111"
   },
   {
@@ -164,7 +164,7 @@
     "notes": "Начало Аята аль-Курси (2:255) и Суры 3:2",
     "audio": "audio/phrase_la_ilaha_illa_huwa.m4a",
     "id": "w_014_phrase_la_ilaha_illa_huwa",
-    "coverageWeight": 0.15,
+    "coverageWeight": 0.04,
     "ayahRef": "3:2"
   },
   {
@@ -176,7 +176,7 @@
     "notes": "Формула упования в трудностях",
     "audio": "audio/phrase_hasbuna_llah.m4a",
     "id": "w_015_phrase_hasbuna_llah",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.01,
     "ayahRef": "3:173"
   },
   {
@@ -188,7 +188,7 @@
     "notes": "Самое частое дуа Пророка ﷺ",
     "audio": "audio/phrase_rabbana_atina.m4a",
     "id": "w_016_phrase_rabbana_atina",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.01,
     "ayahRef": "2:201"
   },
   {
@@ -200,7 +200,7 @@
     "notes": "Поддержка терпеливых",
     "audio": "audio/phrase_inna_llaha_maa_sabirin.m4a",
     "id": "w_017_phrase_inna_llaha_maa_sabirin",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.01,
     "ayahRef": "2:153"
   },
   {
@@ -212,7 +212,7 @@
     "notes": "Сура Аль-Ихляс (суть таухида)",
     "audio": "audio/phrase_qul_huwa_llahu_ahad.m4a",
     "id": "w_018_phrase_qul_huwa_llahu_ahad",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.01,
     "ayahRef": "112:1"
   },
   {
@@ -224,7 +224,7 @@
     "notes": "Призыв к полному доверию Богу",
     "audio": "audio/phrase_wa_tawakkal_ala_llah.m4a",
     "id": "w_019_phrase_wa_tawakkal_ala_llah",
-    "coverageWeight": 0.04,
+    "coverageWeight": 0.01,
     "ayahRef": "33:3"
   },
   {
@@ -236,8 +236,8 @@
     "notes": "Самое частое парное словосочетание",
     "audio": "audio/phrase_samawati_wal_ard.m4a",
     "id": "w_020_phrase_samawati_wal_ard",
-    "coverageWeight": 0.34,
-    "ayahRef": "85:9"
+    "coverageWeight": 0.17,
+    "ayahRef": "6:1"
   },
   {
     "arabic": "مِن دُونِ اللَّهِ",
@@ -248,7 +248,7 @@
     "notes": "Критика ложных божеств",
     "audio": "audio/phrase_min_duni_llah.m4a",
     "id": "w_021_phrase_min_duni_llah",
-    "coverageWeight": 0.29,
+    "coverageWeight": 0.1,
     "ayahRef": "53:58"
   },
   {
@@ -260,7 +260,7 @@
     "notes": "Призыв к разуму и логике",
     "audio": "audio/phrase_afala_taqilun.m4a",
     "id": "w_022_phrase_afala_taqilun",
-    "coverageWeight": 0.03,
+    "coverageWeight": 0.02,
     "ayahRef": "37:138"
   },
   {
@@ -272,7 +272,7 @@
     "notes": "Призыв к осмыслению знамений",
     "audio": "audio/phrase_afala_tatadhakkarun.mp3",
     "id": "w_023_phrase_afala_tatadhakkarun",
-    "coverageWeight": 0.05,
+    "coverageWeight": 0.02,
     "ayahRef": "32:4"
   },
   {
@@ -284,7 +284,7 @@
     "notes": "Всеобщее обращение к человечеству",
     "audio": "audio/phrase_ya_ayyuha_nas.m4a",
     "id": "w_024_phrase_ya_ayyuha_nas",
-    "coverageWeight": 0.08,
+    "coverageWeight": 0.03,
     "ayahRef": "2:21"
   },
   {
@@ -296,7 +296,7 @@
     "notes": "Искренние деяния ради Создателя",
     "audio": "audio/phrase_fi_sabili_llah.m4a",
     "id": "w_025_phrase_fi_sabili_llah",
-    "coverageWeight": 0.23,
+    "coverageWeight": 0.08,
     "ayahRef": "2:244"
   },
   {
@@ -308,7 +308,7 @@
     "notes": "مِنَ اللَّهِ (от Аллаха)",
     "audio": "audio/word_min.mp3",
     "id": "w_026_word_min",
-    "coverageWeight": 4.28,
+    "coverageWeight": 4.17,
     "ayahRef": "70:3"
   },
   {
@@ -320,7 +320,7 @@
     "notes": "فِي الْأَرْضِ (на земле)",
     "audio": "audio/word_fi.mp3",
     "id": "w_027_word_fi",
-    "coverageWeight": 1.62,
+    "coverageWeight": 2.2,
     "ayahRef": "51:20"
   },
   {
@@ -332,7 +332,7 @@
     "notes": "مَا عِندَكُمْ (то, что у вас)",
     "audio": "audio/word_ma.mp3",
     "id": "w_028_word_ma",
-    "coverageWeight": 2.8,
+    "coverageWeight": 3.36,
     "ayahRef": "16:96"
   },
   {
@@ -344,7 +344,7 @@
     "notes": "لَا إِلَٰهَ إِلَّا اللَّهُ",
     "audio": "audio/word_la.mp3",
     "id": "w_029_word_la",
-    "coverageWeight": 2.15,
+    "coverageWeight": 2.2,
     "ayahRef": "37:35"
   },
   {
@@ -356,7 +356,7 @@
     "notes": "إِنَّ اللَّهَ مَعَنَا (Воистине, Аллах с нами)",
     "audio": "audio/word_inna.mp3",
     "id": "w_030_word_inna",
-    "coverageWeight": 3.16,
+    "coverageWeight": 2.17,
     "ayahRef": "9:40"
   },
   {
@@ -368,7 +368,7 @@
     "notes": "أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
     "audio": "audio/word_anna.mp3",
     "id": "w_031_word_anna",
-    "coverageWeight": 3.16,
+    "coverageWeight": 0.88,
     "ayahRef": "2:106"
   },
   {
@@ -380,7 +380,7 @@
     "notes": "عَلَى اللَّهِ (на Аллаха)",
     "audio": "audio/word_w_032_prt.mp3",
     "id": "w_032_prt",
-    "coverageWeight": 0.96,
+    "coverageWeight": 1.87,
     "ayahRef": "14:20"
   },
   {
@@ -392,7 +392,7 @@
     "notes": "إِلَى اللَّهِ مَرْجِعُكُمْ",
     "audio": "audio/word_w_033_prt.mp3",
     "id": "w_033_prt",
-    "coverageWeight": 0.6,
+    "coverageWeight": 0.96,
     "ayahRef": "11:4"
   },
   {
@@ -404,7 +404,7 @@
     "notes": "الَّذِي خَلَقَ (Тот, Который сотворил)",
     "audio": "audio/word_allazi.mp3",
     "id": "w_034_word_allazi",
-    "coverageWeight": 0.42,
+    "coverageWeight": 0.39,
     "ayahRef": "87:2"
   },
   {
@@ -428,7 +428,7 @@
     "notes": "ذَٰلِكَ الْكِتَابُ (Это Писание)",
     "audio": "audio/word_w_036_prt.mp3",
     "id": "w_036_prt",
-    "coverageWeight": 0.5,
+    "coverageWeight": 0.67,
     "ayahRef": "2:2"
   },
   {
@@ -440,7 +440,7 @@
     "notes": "هَٰذَا بَيَانٌ (Это разъяснение)",
     "audio": "audio/word_w_037_prt.mp3",
     "id": "w_037_prt",
-    "coverageWeight": 0.29,
+    "coverageWeight": 0.34,
     "ayahRef": "3:138"
   },
   {
@@ -464,7 +464,7 @@
     "notes": "هُمُ الْمُفْلِحُونَ (они — преуспевшие)",
     "audio": "audio/word_w_039_prt.mp3",
     "id": "w_039_prt",
-    "coverageWeight": 1.11,
+    "coverageWeight": 0.57,
     "ayahRef": "23:102"
   },
   {
@@ -476,7 +476,7 @@
     "notes": "إِنَّكَ أَنْتَ التَّوَّابُ",
     "audio": "audio/word_w_040_prt.mp3",
     "id": "w_040_prt",
-    "coverageWeight": 0.13,
+    "coverageWeight": 0.1,
     "ayahRef": "2:128"
   },
   {
@@ -488,7 +488,7 @@
     "notes": "وَأَنْتُمْ تَعْلَمُونَ (и вы знаете)",
     "audio": "audio/word_w_041_prt.mp3",
     "id": "w_041_prt",
-    "coverageWeight": 0.16,
+    "coverageWeight": 0.17,
     "ayahRef": "2:42"
   },
   {
@@ -512,7 +512,7 @@
     "notes": "لَا إِلَٰهَ إِلَّا اللَّهُ",
     "audio": "audio/word_w_043_prt.mp3",
     "id": "w_043_prt",
-    "coverageWeight": 0.99,
+    "coverageWeight": 0.85,
     "ayahRef": "37:35"
   },
   {
@@ -560,7 +560,7 @@
     "notes": "وَإِذْ قَالَ رَبُّكَ (И вот сказал Господь твой)",
     "audio": "audio/word_w_047_prt.mp3",
     "id": "w_047_prt",
-    "coverageWeight": 0.31,
+    "coverageWeight": 0.32,
     "ayahRef": "15:28"
   },
   {
@@ -572,7 +572,7 @@
     "notes": "إِذَا جَاءَ نَصْرُ اللَّهِ",
     "audio": "audio/word_w_048_prt.mp3",
     "id": "w_048_prt",
-    "coverageWeight": 0.57,
+    "coverageWeight": 0.53,
     "ayahRef": "110:1"
   },
   {
@@ -584,7 +584,7 @@
     "notes": "إِنْ كُنتُمْ صَادِقِينَ (если вы правдивы)",
     "audio": "audio/word_w_049_prt.mp3",
     "id": "w_049_prt",
-    "coverageWeight": 3.16,
+    "coverageWeight": 0.89,
     "ayahRef": "56:87"
   },
   {
@@ -596,7 +596,7 @@
     "notes": "وَلَوْ كَانُوا يَعْلَمُونَ",
     "audio": "audio/word_w_050_prt.mp3",
     "id": "w_050_prt",
-    "coverageWeight": 0.25,
+    "coverageWeight": 0.22,
     "ayahRef": "68:33"
   },
   {
@@ -632,7 +632,7 @@
     "notes": "رَضِيَ اللَّهُ عَنْهُمْ (доволен ими Аллах)",
     "audio": "audio/word_w_053_prt.mp3",
     "id": "w_053_prt",
-    "coverageWeight": 0.3,
+    "coverageWeight": 0.6,
     "ayahRef": "98:8"
   },
   {
@@ -644,7 +644,7 @@
     "notes": "إِنَّ اللَّهَ مَعَنَا (Аллах с нами)",
     "audio": "audio/word_w_054_prt.mp3",
     "id": "w_054_prt",
-    "coverageWeight": 0.08,
+    "coverageWeight": 0.21,
     "ayahRef": "9:40"
   },
   {
@@ -656,7 +656,7 @@
     "notes": "بَيْنَ أَيْدِيهِمْ (перед ними)",
     "audio": "audio/word_w_055_prt.mp3",
     "id": "w_055_prt",
-    "coverageWeight": 0.11,
+    "coverageWeight": 0.3,
     "ayahRef": "20:110"
   },
   {
@@ -668,7 +668,7 @@
     "notes": "مِن قَبْلِكُمْ (до вас)",
     "audio": "audio/word_w_056_prt.mp3",
     "id": "w_056_prt",
-    "coverageWeight": 0.15,
+    "coverageWeight": 0.19,
     "ayahRef": "5:102"
   },
   {
@@ -680,7 +680,7 @@
     "notes": "مِن بَعْدِ مَوْتِهَا (после её смерти)",
     "audio": "audio/word_w_057_prt.mp3",
     "id": "w_057_prt",
-    "coverageWeight": 0.19,
+    "coverageWeight": 0.25,
     "ayahRef": "29:63"
   },
   {
@@ -692,7 +692,7 @@
     "notes": "عِندَ اللَّهِ (у Аллаха)",
     "audio": "audio/word_w_058_prt.mp3",
     "id": "w_058_prt",
-    "coverageWeight": 0.16,
+    "coverageWeight": 0.26,
     "ayahRef": "61:3"
   },
   {
@@ -704,7 +704,7 @@
     "notes": "مِن دُونِ اللَّهِ (помимо Аллаха)",
     "audio": "audio/word_w_059_prt.mp3",
     "id": "w_059_prt",
-    "coverageWeight": 0.12,
+    "coverageWeight": 0.18,
     "ayahRef": "53:58"
   },
   {
@@ -716,7 +716,7 @@
     "notes": "كَمَا آمَنَ النَّاسُ",
     "audio": "audio/word_w_060_prt.mp3",
     "id": "w_060_prt",
-    "coverageWeight": 0.09,
+    "coverageWeight": 0.15,
     "ayahRef": "2:13"
   },
   {
@@ -728,7 +728,7 @@
     "notes": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ",
     "audio": "audio/word_w_061_prt.mp3",
     "id": "w_061_prt",
-    "coverageWeight": 0.11,
+    "coverageWeight": 0.1,
     "ayahRef": "89:6"
   },
   {
@@ -737,10 +737,10 @@
     "translit": "айна",
     "freq": "~40 раз",
     "category": "частицы/союзы/предлоги",
-    "notes": "فَأَيْنَ تَذْهَبُونَ (Куда же вы идете?)",
+    "notes": "فَأَيْنَ تَذْهَبُونَ (Куда же вы идёте?)",
     "audio": "audio/word_w_062_prt.mp3",
     "id": "w_062_prt",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.05,
     "ayahRef": "81:26"
   },
   {
@@ -752,7 +752,7 @@
     "notes": "مَتَىٰ نَصْرُ اللَّهِ (Когда помощь Аллаха?)",
     "audio": "audio/word_w_063_prt.mp3",
     "id": "w_063_prt",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.03,
     "ayahRef": "2:214"
   },
   {
@@ -764,7 +764,7 @@
     "notes": "كَلَّا سَوْفَ تَعْلَمُونَ",
     "audio": "audio/word_w_064_prt.mp3",
     "id": "w_064_prt",
-    "coverageWeight": 0.06,
+    "coverageWeight": 0.04,
     "ayahRef": "102:3"
   },
   {
@@ -773,22 +773,22 @@
     "translit": "наʻам",
     "freq": "~4 раза",
     "category": "частицы/союзы/предлоги",
-    "notes": "قَالُوا نَعَمْ (Они сказали: «Да»)",
+    "notes": "قُلْ نَعَمْ وَأَنتُمْ دَٰخِرُونَ (Скажи: «Да, и вы будете унижены!»)",
     "audio": "audio/word_w_065_prt.mp3",
     "id": "w_065_prt",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.01,
     "ayahRef": "37:18"
   },
   {
     "arabic": "قَالَ",
     "translation": "он сказал (повел. قُلْ)",
-    "translit": "каля / куль",
+    "translit": "ка́ля / куль",
     "freq": "~1722 раза",
     "category": "глаголы",
     "notes": "قَالَ رَبِّ اغْفِرْ لِي / قُلْ هُوَ اللَّهُ",
     "audio": "audio/word_qul.mp3",
     "id": "w_066_word_qul",
-    "coverageWeight": 0.68,
+    "coverageWeight": 2.22,
     "ayahRef": "2:30"
   },
   {
@@ -800,7 +800,7 @@
     "notes": "وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا",
     "audio": "audio/word_kana.mp3",
     "id": "w_067_word_kana",
-    "coverageWeight": 0.56,
+    "coverageWeight": 1.75,
     "ayahRef": "4:111"
   },
   {
@@ -812,7 +812,7 @@
     "notes": "آمَنَ الرَّسُولُ بِمَا أُنزِلَ",
     "audio": "audio/word_amana.mp3",
     "id": "w_068_word_amana",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.69,
     "ayahRef": "2:285"
   },
   {
@@ -824,7 +824,7 @@
     "notes": "عَلِمَ اللَّهُ أَنَّكُمْ",
     "audio": "audio/word_w_069_vrb.mp3",
     "id": "w_069_vrb",
-    "coverageWeight": 0.15,
+    "coverageWeight": 0.67,
     "ayahRef": "2:235"
   },
   {
@@ -836,19 +836,19 @@
     "notes": "جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا",
     "audio": "audio/word_w_070_vrb.mp3",
     "id": "w_070_vrb",
-    "coverageWeight": 0.1,
+    "coverageWeight": 0.45,
     "ayahRef": "2:22"
   },
   {
     "arabic": "جَاءَ",
-    "translation": "он пришел, явился",
-    "translit": "джа'а",
+    "translation": "он пришёл, явился",
+    "translit": "джа’а",
     "freq": "~278 раз",
     "category": "глаголы",
     "notes": "إِذَا جَاءَ نَصْرُ اللَّهِ",
     "audio": "audio/word_jaa.mp3",
     "id": "w_071_word_jaa",
-    "coverageWeight": 0.09,
+    "coverageWeight": 0.36,
     "ayahRef": "110:1"
   },
   {
@@ -860,55 +860,55 @@
     "notes": "وَعَمِلَ صَالِحًا (и поступал праведно)",
     "audio": "audio/word_w_072_vrb.mp3",
     "id": "w_072_vrb",
-    "coverageWeight": 0.04,
+    "coverageWeight": 0.36,
     "ayahRef": "25:71"
   },
   {
     "arabic": "آتَى",
     "translation": "он даровал, дал",
-    "translit": "ата",
+    "translit": "а̄та̄",
     "freq": "~271 раз",
     "category": "глаголы",
     "notes": "وَآتَى الْمَالَ عَلَىٰ حُبِّهِ",
     "audio": "audio/word_w_073_vrb.mp3",
     "id": "w_073_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.35,
     "ayahRef": "2:177"
   },
   {
     "arabic": "رَأَى",
     "translation": "он увидел, узрел",
-    "translit": "ра'а",
+    "translit": "ра’а",
     "freq": "~271 раз",
     "category": "глаголы",
     "notes": "أَلَمْ تَرَ إِلَىٰ رَبِّكَ",
     "audio": "audio/word_w_074_vrb.mp3",
     "id": "w_074_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.35,
     "ayahRef": "25:45"
   },
   {
     "arabic": "أَتَى",
-    "translation": "он пришел, наступил",
-    "translit": "ата",
+    "translation": "он пришёл, наступил",
+    "translit": "ата́",
     "freq": "~264 раза",
     "category": "глаголы",
     "notes": "أَتَىٰ أَمْرُ اللَّهِ",
     "audio": "audio/word_w_075_vrb.mp3",
     "id": "w_075_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.34,
     "ayahRef": "16:1"
   },
   {
     "arabic": "شَاءَ",
     "translation": "он пожелал",
-    "translit": "ша'а",
+    "translit": "ша’а",
     "freq": "~236 раз",
     "category": "глаголы",
     "notes": "إِنْ شَاءَ اللَّهُ (если пожелает Аллах)",
     "audio": "audio/word_w_076_vrb.mp3",
     "id": "w_076_vrb",
-    "coverageWeight": 0.07,
+    "coverageWeight": 0.3,
     "ayahRef": "18:69"
   },
   {
@@ -920,7 +920,7 @@
     "notes": "خَلَقَ الْإِنسَانَ مِن عَلَقٍ",
     "audio": "audio/word_khalaq.mp3",
     "id": "w_077_word_khalaq",
-    "coverageWeight": 0.16,
+    "coverageWeight": 0.24,
     "ayahRef": "96:2"
   },
   {
@@ -932,19 +932,19 @@
     "notes": "أَنزَلَ مِنَ السَّمَاءِ مَاءً",
     "audio": "audio/word_w_078_vrb.mp3",
     "id": "w_078_vrb",
-    "coverageWeight": 0.14,
+    "coverageWeight": 0.25,
     "ayahRef": "16:10"
   },
   {
     "arabic": "كَذَّبَ",
-    "translation": "он счел ложью",
+    "translation": "он счёл ложью",
     "translit": "каззаба",
     "freq": "~180 раз",
     "category": "глаголы",
     "notes": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ",
     "audio": "audio/word_w_079_vrb.mp3",
     "id": "w_079_vrb",
-    "coverageWeight": 0.06,
+    "coverageWeight": 0.23,
     "ayahRef": "50:12"
   },
   {
@@ -956,31 +956,31 @@
     "notes": "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ",
     "audio": "audio/word_w_080_vrb.mp3",
     "id": "w_080_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.22,
     "ayahRef": "16:125"
   },
   {
     "arabic": "اتَّقَى",
-    "translation": "он побоялся, остерегся",
+    "translation": "он побоялся, остерёгся",
     "translit": "иттака",
     "freq": "~165 раз",
     "category": "глаголы",
     "notes": "اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ",
     "audio": "audio/word_w_081_vrb.mp3",
     "id": "w_081_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.21,
     "ayahRef": "3:102"
   },
   {
     "arabic": "هَدَى",
-    "translation": "он повел прямым путем",
+    "translation": "он повёл прямым путём",
     "translit": "хада",
     "freq": "~155 раз",
     "category": "глаголы",
     "notes": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
     "audio": "audio/word_w_082_vrb.mp3",
     "id": "w_082_vrb",
-    "coverageWeight": 0.13,
+    "coverageWeight": 0.2,
     "ayahRef": "1:6"
   },
   {
@@ -992,7 +992,7 @@
     "notes": "إِنَّمَا أَمْرُهُ إِذَا أَرَادَ شَيْئًا",
     "audio": "audio/word_w_083_vrb.mp3",
     "id": "w_083_vrb",
-    "coverageWeight": 0.03,
+    "coverageWeight": 0.18,
     "ayahRef": "36:82"
   },
   {
@@ -1004,7 +1004,7 @@
     "notes": "فَإِن تَوَلَّوْا فَقُلْ",
     "audio": "audio/word_w_084_vrb.mp3",
     "id": "w_084_vrb",
-    "coverageWeight": 0.03,
+    "coverageWeight": 0.17,
     "ayahRef": "21:109"
   },
   {
@@ -1016,19 +1016,19 @@
     "notes": "وَمَا ظَلَمْنَاهُمْ",
     "audio": "audio/word_w_085_vrb.mp3",
     "id": "w_085_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.15,
     "ayahRef": "43:76"
   },
   {
     "arabic": "وَجَدَ",
-    "translation": "он нашел",
+    "translation": "он нашёл",
     "translit": "ваджада",
     "freq": "~105 раз",
     "category": "глаголы",
     "notes": "وَوَجَدَكَ ضَالًّا فَهَدَىٰ",
     "audio": "audio/word_w_086_vrb.mp3",
     "id": "w_086_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.14,
     "ayahRef": "93:7"
   },
   {
@@ -1040,7 +1040,7 @@
     "notes": "إِنَّا أَرْسَلْنَاكَ شَاهِدًا",
     "audio": "audio/word_w_087_vrb.mp3",
     "id": "w_087_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.17,
     "ayahRef": "48:8"
   },
   {
@@ -1052,7 +1052,7 @@
     "notes": "نَزَّلَ عَلَيْكَ الْكِتَابَ",
     "audio": "audio/word_w_088_vrb.mp3",
     "id": "w_088_vrb",
-    "coverageWeight": 0.03,
+    "coverageWeight": 0.12,
     "ayahRef": "3:3"
   },
   {
@@ -1064,7 +1064,7 @@
     "notes": "وَاذْكُر رَّبَّكَ فِي نَفْسِكَ",
     "audio": "audio/word_w_089_vrb.mp3",
     "id": "w_089_vrb",
-    "coverageWeight": 0.1,
+    "coverageWeight": 0.11,
     "ayahRef": "7:205"
   },
   {
@@ -1076,7 +1076,7 @@
     "notes": "لَا تَخَفْ وَلَا تَحْزَنْ",
     "audio": "audio/word_w_090_vrb.mp3",
     "id": "w_090_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.15,
     "ayahRef": "29:33"
   },
   {
@@ -1088,7 +1088,7 @@
     "notes": "سَمِعْنَا وَأَطَعْنَا (мы услышали и повинуемся)",
     "audio": "audio/word_w_091_vrb.mp3",
     "id": "w_091_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.13,
     "ayahRef": "24:51"
   },
   {
@@ -1100,7 +1100,7 @@
     "notes": "رَبِّ اغْفِرْ وَارْحَمْ",
     "audio": "audio/word_w_092_vrb.mp3",
     "id": "w_092_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.12,
     "ayahRef": "23:118"
   },
   {
@@ -1112,7 +1112,7 @@
     "notes": "وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ",
     "audio": "audio/word_w_093_vrb.mp3",
     "id": "w_093_vrb",
-    "coverageWeight": 0.03,
+    "coverageWeight": 0.12,
     "ayahRef": "8:3"
   },
   {
@@ -1124,7 +1124,7 @@
     "notes": "إِيَّاكَ نَعْبُدُ (Тебе одному поклоняемся)",
     "audio": "audio/word_w_094_vrb.mp3",
     "id": "w_094_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.1,
     "ayahRef": "1:5"
   },
   {
@@ -1136,7 +1136,7 @@
     "notes": "وَاصْبِرْ عَلَىٰ مَا أَصَابَكَ",
     "audio": "audio/word_w_095_vrb.mp3",
     "id": "w_095_vrb",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.1,
     "ayahRef": "31:17"
   },
   {
@@ -1148,7 +1148,7 @@
     "notes": "قُلْ هُوَ اللَّهُ أَحَدٌ",
     "audio": "audio/word_allah.mp3",
     "id": "w_096_word_allah",
-    "coverageWeight": 3.83,
+    "coverageWeight": 3.49,
     "ayahRef": "112:1"
   },
   {
@@ -1160,7 +1160,7 @@
     "notes": "رَبِّ الْعَالَمِينَ (Господь миров)",
     "audio": "audio/word_rabb.mp3",
     "id": "w_097_word_rabb",
-    "coverageWeight": 0.19,
+    "coverageWeight": 1.26,
     "ayahRef": "1:2"
   },
   {
@@ -1184,7 +1184,7 @@
     "notes": "خَلَقَ الْإِنسَانَ مِن عَلَقٍ (Сотворил человека)",
     "audio": "audio/word_insan.mp3",
     "id": "w_099_word_insan",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.08,
     "ayahRef": "96:2"
   },
   {
@@ -1196,7 +1196,7 @@
     "notes": "أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا",
     "audio": "audio/word_w_100_noun.mp3",
     "id": "w_100_noun",
-    "coverageWeight": 0.58,
+    "coverageWeight": 0.6,
     "ayahRef": "78:6"
   },
   {
@@ -1208,7 +1208,7 @@
     "notes": "وَالسَّمَاءِ ذَاتِ الْبُرُوجِ",
     "audio": "audio/word_w_101_noun.mp3",
     "id": "w_101_noun",
-    "coverageWeight": 0.15,
+    "coverageWeight": 0.4,
     "ayahRef": "85:1"
   },
   {
@@ -1220,7 +1220,7 @@
     "notes": "مَالِكِ يَوْمِ الدِّينِ (Владыка Дня суда)",
     "audio": "audio/word_w_102_noun.mp3",
     "id": "w_102_noun",
-    "coverageWeight": 0.45,
+    "coverageWeight": 0.52,
     "ayahRef": "1:4"
   },
   {
@@ -1232,7 +1232,7 @@
     "notes": "تِلْكَ آيَاتُ الْكِتَابِ",
     "audio": "audio/word_w_103_noun.mp3",
     "id": "w_103_noun",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.49,
     "ayahRef": "31:2"
   },
   {
@@ -1244,7 +1244,7 @@
     "notes": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ",
     "audio": "audio/word_w_104_noun.mp3",
     "id": "w_104_noun",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.34,
     "ayahRef": "2:2"
   },
   {
@@ -1256,7 +1256,7 @@
     "notes": "عَذَابٌ أَلِيمٌ (мучительное наказание)",
     "audio": "audio/word_w_105_noun.mp3",
     "id": "w_105_noun",
-    "coverageWeight": 0.34,
+    "coverageWeight": 0.42,
     "ayahRef": "84:24"
   },
   {
@@ -1268,7 +1268,7 @@
     "notes": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ (Каждая душа вкусит смерть)",
     "audio": "audio/word_w_106_noun.mp3",
     "id": "w_106_noun",
-    "coverageWeight": 0.09,
+    "coverageWeight": 0.38,
     "ayahRef": "29:57"
   },
   {
@@ -1280,7 +1280,7 @@
     "notes": "قَوْمِ نُوحٍ (народ Нуха)",
     "audio": "audio/word_w_107_noun.mp3",
     "id": "w_107_noun",
-    "coverageWeight": 0.27,
+    "coverageWeight": 0.49,
     "ayahRef": "26:105"
   },
   {
@@ -1292,7 +1292,7 @@
     "notes": "عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
     "audio": "audio/word_w_108_noun.mp3",
     "id": "w_108_noun",
-    "coverageWeight": 0.26,
+    "coverageWeight": 0.37,
     "ayahRef": "11:4"
   },
   {
@@ -1304,7 +1304,7 @@
     "notes": "مُّحَمَّدٌ رَّسُولُ اللَّهِ",
     "audio": "audio/word_w_109_noun.mp3",
     "id": "w_109_noun",
-    "coverageWeight": 0.19,
+    "coverageWeight": 0.43,
     "ayahRef": "48:29"
   },
   {
@@ -1316,7 +1316,7 @@
     "notes": "وَتَوَاصَوْا بِالْحَقِّ (заповедали истину)",
     "audio": "audio/word_w_110_noun.mp3",
     "id": "w_110_noun",
-    "coverageWeight": 0.3,
+    "coverageWeight": 0.32,
     "ayahRef": "103:3"
   },
   {
@@ -1328,7 +1328,7 @@
     "notes": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
     "audio": "audio/word_w_111_noun.mp3",
     "id": "w_111_noun",
-    "coverageWeight": 0.03,
+    "coverageWeight": 0.17,
     "ayahRef": "13:28"
   },
   {
@@ -1340,7 +1340,7 @@
     "notes": "الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ",
     "audio": "audio/word_w_112_noun.mp3",
     "id": "w_112_noun",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.11,
     "ayahRef": "18:46"
   },
   {
@@ -1352,7 +1352,7 @@
     "notes": "رَبِّ زِدْنِي عِلْمًا (Господи, умножь мои знания)",
     "audio": "audio/word_w_113_noun.mp3",
     "id": "w_113_noun",
-    "coverageWeight": 0.15,
+    "coverageWeight": 0.14,
     "ayahRef": "20:114"
   },
   {
@@ -1364,7 +1364,7 @@
     "notes": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
     "audio": "audio/word_w_114_noun.mp3",
     "id": "w_114_noun",
-    "coverageWeight": 0.03,
+    "coverageWeight": 0.06,
     "ayahRef": "24:35"
   },
   {
@@ -1376,7 +1376,7 @@
     "notes": "فَاتَّقُوا النَّارَ الَّتِي وَقُودُهَا النَّاسُ",
     "audio": "audio/word_w_115_noun.mp3",
     "id": "w_115_noun",
-    "coverageWeight": 0.16,
+    "coverageWeight": 0.19,
     "ayahRef": "2:24"
   },
   {
@@ -1388,7 +1388,7 @@
     "notes": "ادْخُلُوا الْجَنَّةَ بِمَا كُنتُمْ تَعْمَلُونَ",
     "audio": "audio/word_w_116_noun.mp3",
     "id": "w_116_noun",
-    "coverageWeight": 0.1,
+    "coverageWeight": 0.19,
     "ayahRef": "16:32"
   },
   {
@@ -1412,7 +1412,7 @@
     "notes": "وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ",
     "audio": "audio/word_w_118_noun.mp3",
     "id": "w_118_noun",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.15,
     "ayahRef": "87:17"
   },
   {
@@ -1448,7 +1448,7 @@
     "notes": "وَاللَّيْلِ إِذَا يَغْشَىٰ",
     "audio": "audio/word_w_121_noun.mp3",
     "id": "w_121_noun",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.12,
     "ayahRef": "92:1"
   },
   {
@@ -1466,7 +1466,7 @@
   {
     "arabic": "مَاء",
     "translation": "вода",
-    "translit": "Ма'",
+    "translit": "Ма’",
     "freq": "~63 раза",
     "category": "существительные",
     "notes": "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ",
@@ -1484,7 +1484,7 @@
     "notes": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ",
     "audio": "audio/word_w_124_noun.mp3",
     "id": "w_124_noun",
-    "coverageWeight": 0.04,
+    "coverageWeight": 0.18,
     "ayahRef": "17:1"
   },
   {
@@ -1496,7 +1496,7 @@
     "notes": "تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا",
     "audio": "audio/word_w_125_noun.mp3",
     "id": "w_125_noun",
-    "coverageWeight": 0.08,
+    "coverageWeight": 0.11,
     "ayahRef": "97:4"
   },
   {
@@ -1508,7 +1508,7 @@
     "notes": "مِن شَرِّ مَا خَلَقَ (от зла того, что сотворил)",
     "audio": "audio/word_sharr.mp3",
     "id": "w_126_word_sharr",
-    "coverageWeight": 0.06,
+    "coverageWeight": 0.04,
     "ayahRef": "113:2"
   },
   {
@@ -1520,7 +1520,7 @@
     "notes": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
     "audio": "audio/word_w_127_noun.mp3",
     "id": "w_127_noun",
-    "coverageWeight": 0.18,
+    "coverageWeight": 0.23,
     "ayahRef": "99:7"
   },
   {
@@ -1532,7 +1532,7 @@
     "notes": "اللَّهُ أَحَدٌ",
     "audio": "audio/word_ahad.mp3",
     "id": "w_128_word_ahad",
-    "coverageWeight": 0.04,
+    "coverageWeight": 0.11,
     "ayahRef": "112:1"
   },
   {
@@ -1544,7 +1544,7 @@
     "notes": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
     "audio": "audio/word_w_129_noun.mp3",
     "id": "w_129_noun",
-    "coverageWeight": 0.09,
+    "coverageWeight": 0.12,
     "ayahRef": "109:6"
   },
   {
@@ -1556,19 +1556,19 @@
     "notes": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
     "audio": "audio/word_w_130_noun.mp3",
     "id": "w_130_noun",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.06,
     "ayahRef": "1:6"
   },
   {
     "arabic": "وَلَقَدْ خَلَقْنَا الْإِنسَانَ",
     "translation": "И Мы уже сотворили человека",
-    "translit": "Ва-ляк̣ад халяк̣на-ль-инса́н",
+    "translit": "Ва-лякад халякна-ль-инса́н",
     "freq": "~5 раз",
     "category": "фразы",
     "notes": "Встречается 3 раза в этой форме (15:26, 23:12, 50:16) и ещё 2 раза без «ва» (90:4, 95:4)",
     "audio": "audio/phrase_walaqad_khalaqna_insan.mp3",
     "id": "w_131_phrase_walaqad_khalaqna_insan",
-    "coverageWeight": 0.02,
+    "coverageWeight": 0.01,
     "ayahRef": "23:12"
   }
 ]
