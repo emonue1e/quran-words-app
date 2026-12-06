@@ -69,7 +69,7 @@
     "audio": "audio/phrase_qadir.m4a",
     "id": "w_006_phrase_qadir",
     "coverageWeight": 0.25,
-    "ayahRef": "2:106"
+    "ayahRef": "2:20"
   },
   {
     "arabic": "وَهُوَ الْعَزِيزُ الْحَكِيمُ",
@@ -129,7 +129,7 @@
     "audio": "audio/phrase_inna_llaha_samiun_alim.m4a",
     "id": "w_011_phrase_inna_llaha_samiun_alim",
     "coverageWeight": 0.25,
-    "ayahRef": "2:244"
+    "ayahRef": "2:181"
   },
   {
     "arabic": "وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
@@ -356,7 +356,7 @@
     "notes": "إِنَّ اللَّهَ مَعَنَا (Воистине, Аллах с нами)",
     "audio": "audio/word_inna.mp3",
     "id": "w_030_word_inna",
-    "coverageWeight": 3.161,
+    "coverageWeight": 3.162,
     "ayahRef": "9:40"
   },
   {
@@ -368,8 +368,8 @@
     "notes": "أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
     "audio": "audio/word_anna.mp3",
     "id": "w_031_word_anna",
-    "coverageWeight": 3.161,
-    "ayahRef": "48:21"
+    "coverageWeight": 3.162,
+    "ayahRef": "2:106"
   },
   {
     "arabic": "عَلَىٰ",
@@ -464,7 +464,7 @@
     "notes": "هُمُ الْمُفْلِحُونَ (они — преуспевшие)",
     "audio": "audio/word_w_039_prt.mp3",
     "id": "w_039_prt",
-    "coverageWeight": 1.105,
+    "coverageWeight": 1.106,
     "ayahRef": "23:102"
   },
   {
@@ -584,7 +584,7 @@
     "notes": "إِنْ كُنتُمْ صَادِقِينَ (если вы правдивы)",
     "audio": "audio/word_w_049_prt.mp3",
     "id": "w_049_prt",
-    "coverageWeight": 3.161,
+    "coverageWeight": 3.162,
     "ayahRef": "56:87"
   },
   {
@@ -789,7 +789,7 @@
     "audio": "audio/word_qul.mp3",
     "id": "w_066_word_qul",
     "coverageWeight": 0.678,
-    "ayahRef": "112:1"
+    "ayahRef": "2:30"
   },
   {
     "arabic": "كَانَ",
@@ -1148,7 +1148,7 @@
     "notes": "قُلْ هُوَ اللَّهُ أَحَدٌ",
     "audio": "audio/word_allah.mp3",
     "id": "w_096_word_allah",
-    "coverageWeight": 3.837,
+    "coverageWeight": 3.834,
     "ayahRef": "112:1"
   },
   {
@@ -1520,7 +1520,7 @@
     "notes": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
     "audio": "audio/word_w_127_noun.mp3",
     "id": "w_127_noun",
-    "coverageWeight": 0.179,
+    "coverageWeight": 0.18,
     "ayahRef": "99:7"
   },
   {
@@ -1558,5 +1558,17 @@
     "id": "w_130_noun",
     "coverageWeight": 0.15,
     "ayahRef": "1:6"
+  },
+  {
+    "arabic": "وَلَقَدْ خَلَقْنَا الْإِنسَانَ",
+    "translation": "И Мы уже сотворили человека",
+    "translit": "Ва-ляк̣ад халяк̣на-ль-инса́н",
+    "freq": "~5 раз",
+    "category": "фразы",
+    "notes": "Встречается 3 раза в этой форме (15:26, 23:12, 50:16) и ещё 2 раза без «ва» (90:4, 95:4)",
+    "audio": "audio/phrase_walaqad_khalaqna_insan.mp3",
+    "id": "w_131_phrase_walaqad_khalaqna_insan",
+    "coverageWeight": 0.25,
+    "ayahRef": "23:12"
   }
 ]
