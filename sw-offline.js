@@ -1,3 +1,17 @@
+const DEPRECATED_CACHES = ['quran-data-v2', 'local-audio-v3'];
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(
+        keys
+          .filter((key) => DEPRECATED_CACHES.includes(key))
+          .map((key) => caches.delete(key)),
+      ),
+    ),
+  );
+});
+
 // Intercept offline non-navigation fetches before Workbox attempts a network request
 // so missing Cache Storage resources return a controlled response without net::ERR_FAILED.
 self.addEventListener('fetch', (event) => {
