@@ -143,17 +143,17 @@ import{r as y}from"./react-vendor-CycvGi9z.js";/**
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const U=[["path",{d:"m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z",key:"1fy3hk"}]],P1=e("Bookmark",U);/**
+ */const U=[["path",{d:"m15 18-6-6 6-6",key:"1wnfg3"}]],P1=e("ChevronLeft",U);/**
  * @license lucide-react v0.475.0 - ISC
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const F=[["path",{d:"m15 18-6-6 6-6",key:"1wnfg3"}]],V1=e("ChevronLeft",F);/**
+ */const F=[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]],V1=e("ChevronRight",F);/**
  * @license lucide-react v0.475.0 - ISC
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const T=[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]],E1=e("ChevronRight",T);/**
+ */const T=[["path",{d:"m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z",key:"1fy3hk"}]],E1=e("Bookmark",T);/**
  * @license lucide-react v0.475.0 - ISC
  *
  * This source code is licensed under the ISC license.
@@ -258,4 +258,4 @@ import{r as y}from"./react-vendor-CycvGi9z.js";/**
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const k1=[["path",{d:"M12 13v8l-4-4",key:"1f5nwf"}],["path",{d:"m12 21 4-4",key:"1lfcce"}],["path",{d:"M4.393 15.269A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.436 8.284",key:"ui1hmy"}]],n0=e("CloudDownload",k1);export{T1 as A,v1 as B,z1 as C,q1 as D,R1 as E,Y1 as F,e0 as G,o0 as H,a0 as I,c0 as J,t0 as K,m1 as L,B1 as M,n0 as N,D1 as O,N1 as P,w1 as R,j1 as S,L1 as T,U1 as U,S1 as V,g1 as X,A1 as a,b1 as b,M1 as c,f1 as d,u1 as e,C1 as f,$1 as g,r1 as h,l1 as i,x1 as j,_1 as k,p1 as l,P1 as m,V1 as n,E1 as o,H1 as p,J1 as q,X1 as r,W1 as s,Q1 as t,G1 as u,Z1 as v,I1 as w,K1 as x,O1 as y,F1 as z};
+ */const k1=[["path",{d:"M12 13v8l-4-4",key:"1f5nwf"}],["path",{d:"m12 21 4-4",key:"1lfcce"}],["path",{d:"M4.393 15.269A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.436 8.284",key:"ui1hmy"}]],n0=e("CloudDownload",k1);export{T1 as A,v1 as B,z1 as C,q1 as D,R1 as E,Y1 as F,e0 as G,o0 as H,a0 as I,c0 as J,t0 as K,m1 as L,B1 as M,n0 as N,D1 as O,N1 as P,w1 as R,j1 as S,L1 as T,U1 as U,S1 as V,g1 as X,A1 as a,b1 as b,M1 as c,f1 as d,u1 as e,C1 as f,$1 as g,r1 as h,l1 as i,x1 as j,_1 as k,p1 as l,E1 as m,P1 as n,V1 as o,H1 as p,J1 as q,X1 as r,W1 as s,Q1 as t,G1 as u,Z1 as v,I1 as w,K1 as x,O1 as y,F1 as z};

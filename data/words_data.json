@@ -1056,16 +1056,17 @@
     "ayahRef": "3:3"
   },
   {
-    "arabic": "ذَكَرَ",
-    "translation": "он помянул, вспомнил",
-    "translit": "закара",
+    "arabic": "ذَكَرُوا",
+    "translation": "они помянули, вспомнили",
+    "translit": "закару",
     "freq": "~85 раз",
     "category": "глаголы",
     "notes": "وَاذْكُر رَّبَّكَ فِي نَفْسِكَ — «Поминай своего Господа в душе своей»",
     "audio": "audio/word_w_089_vrb.mp3",
     "id": "w_089_vrb",
-    "coverageWeight": 0.1,
-    "ayahRef": "7:205"
+    "coverageWeight": 0.02,
+    "ayahRef": "3:135",
+    "secondaryForm": "основа: ذَكَرَ"
   },
   {
     "arabic": "خَافَ",
@@ -1104,28 +1105,30 @@
     "ayahRef": "23:118"
   },
   {
-    "arabic": "رَزَقَ",
-    "translation": "он наделил уделом",
-    "translit": "разака",
+    "arabic": "رَزَقَكُمْ",
+    "translation": "он наделил вас уделом",
+    "translit": "разакакум",
     "freq": "~90 раз",
     "category": "глаголы",
     "notes": "وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ — «…и расходуют из того, чем Мы их наделили»",
     "audio": "audio/word_w_093_vrb.mp3",
     "id": "w_093_vrb",
-    "coverageWeight": 0.03,
-    "ayahRef": "8:3"
+    "coverageWeight": 0.02,
+    "ayahRef": "30:40",
+    "secondaryForm": "основа: رَزَقَ"
   },
   {
-    "arabic": "عَبَدَ",
-    "translation": "он поклонялся",
-    "translit": "ʻабада",
+    "arabic": "اعْبُدُوا",
+    "translation": "поклоняйтесь!",
+    "translit": "уʻбуду",
     "freq": "~80 раз",
     "category": "глаголы",
     "notes": "إِيَّاكَ نَعْبُدُ (Тебе одному поклоняемся)",
     "audio": "audio/word_w_094_vrb.mp3",
     "id": "w_094_vrb",
-    "coverageWeight": 0.02,
-    "ayahRef": "1:5"
+    "coverageWeight": 0.03,
+    "ayahRef": "2:21",
+    "secondaryForm": "основа: عَبَدَ"
   },
   {
     "arabic": "صَبَرَ",
@@ -1200,16 +1203,17 @@
     "ayahRef": "78:6"
   },
   {
-    "arabic": "سَمَاء / سَمَاوَات",
+    "arabic": "سَمَاء",
     "translation": "небо, небеса",
-    "translit": "Сама / Самават",
+    "translit": "Сама",
     "freq": "~310 раз",
     "category": "существительные",
     "notes": "وَالسَّمَاءِ ذَاتِ الْبُرُوجِ — «Клянусь небом с созвездиями!»",
     "audio": "audio/word_w_101_noun.mp3",
     "id": "w_101_noun",
     "coverageWeight": 0.15,
-    "ayahRef": "85:1"
+    "ayahRef": "85:1",
+    "secondaryForm": "мн. ч.: سَمَاوَات"
   },
   {
     "arabic": "يَوْم",
@@ -1224,16 +1228,17 @@
     "ayahRef": "1:4"
   },
   {
-    "arabic": "آيَة / آيَات",
+    "arabic": "آيَة",
     "translation": "знамение, аят, чудо",
-    "translit": "Айа / Айат",
+    "translit": "Айа",
     "freq": "~382 раза",
     "category": "существительные",
     "notes": "تِلْكَ آيَاتُ الْكِتَابِ — «Это аяты Писания»",
     "audio": "audio/word_w_103_noun.mp3",
     "id": "w_103_noun",
     "coverageWeight": 0.02,
-    "ayahRef": "31:2"
+    "ayahRef": "31:2",
+    "secondaryForm": "мн. ч.: آيَات"
   },
   {
     "arabic": "كِتَاب",
@@ -1260,16 +1265,17 @@
     "ayahRef": "84:24"
   },
   {
-    "arabic": "نَفْس / أَنفُس",
+    "arabic": "نَفْس",
     "translation": "душа, личность, сущность",
-    "translit": "Нафс / Анфус",
+    "translit": "Нафс",
     "freq": "~295 раз",
     "category": "существительные",
     "notes": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ (Каждая душа вкусит смерть)",
     "audio": "audio/word_w_106_noun.mp3",
     "id": "w_106_noun",
-    "coverageWeight": 0.09,
-    "ayahRef": "29:57"
+    "coverageWeight": 0.08,
+    "ayahRef": "29:57",
+    "secondaryForm": "мн. ч.: أَنفُس"
   },
   {
     "arabic": "قَوْم",
@@ -1296,16 +1302,17 @@
     "ayahRef": "11:4"
   },
   {
-    "arabic": "رَسُول / رُسُل",
+    "arabic": "رَسُول",
     "translation": "посланник, посланники",
-    "translit": "Расуль / Русуль",
+    "translit": "Расуль",
     "freq": "~332 раза",
     "category": "существительные",
     "notes": "مُّحَمَّدٌ رَّسُولُ اللَّهِ — «Мухаммад — посланник Аллаха»",
     "audio": "audio/word_w_109_noun.mp3",
     "id": "w_109_noun",
-    "coverageWeight": 0.19,
-    "ayahRef": "48:29"
+    "coverageWeight": 0.14,
+    "ayahRef": "48:29",
+    "secondaryForm": "мн. ч.: رُسُل"
   },
   {
     "arabic": "حَقّ",
@@ -1320,28 +1327,30 @@
     "ayahRef": "103:3"
   },
   {
-    "arabic": "قَلْب / قُلُوب",
+    "arabic": "قَلْب",
     "translation": "сердце, сердца",
-    "translit": "Кальб / Кулюб",
+    "translit": "Кальб",
     "freq": "~132 раза",
     "category": "существительные",
     "notes": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ — «Разве не поминанием Аллаха успокаиваются сердца?»",
     "audio": "audio/word_w_111_noun.mp3",
     "id": "w_111_noun",
-    "coverageWeight": 0.03,
-    "ayahRef": "13:28"
+    "coverageWeight": 0.02,
+    "ayahRef": "13:28",
+    "secondaryForm": "мн. ч.: قُلُوب"
   },
   {
-    "arabic": "مَال / أَمْوَال",
+    "arabic": "مَال",
     "translation": "имущество, богатство",
-    "translit": "Маль / Амваль",
+    "translit": "Маль",
     "freq": "~86 раз",
     "category": "существительные",
     "notes": "الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ — «Имущество и дети — украшение земной жизни»",
     "audio": "audio/word_w_112_noun.mp3",
     "id": "w_112_noun",
     "coverageWeight": 0.02,
-    "ayahRef": "18:46"
+    "ayahRef": "18:46",
+    "secondaryForm": "мн. ч.: أَمْوَال"
   },
   {
     "arabic": "عِلْم",
@@ -1380,16 +1389,17 @@
     "ayahRef": "2:24"
   },
   {
-    "arabic": "جَنَّة / جَنَّات",
+    "arabic": "جَنَّة",
     "translation": "Рай, райские сады",
-    "translit": "Джанна / Джаннат",
+    "translit": "Джанна",
     "freq": "~147 раз",
     "category": "существительные",
     "notes": "ادْخُلُوا الْجَنَّةَ بِمَا كُنتُمْ تَعْمَلُونَ — «Войдите в Рай за то, что вы делали»",
     "audio": "audio/word_w_116_noun.mp3",
     "id": "w_116_noun",
     "coverageWeight": 0.1,
-    "ayahRef": "16:32"
+    "ayahRef": "16:32",
+    "secondaryForm": "мн. ч.: جَنَّات"
   },
   {
     "arabic": "دُنْيَا",
@@ -1404,16 +1414,17 @@
     "ayahRef": "79:38"
   },
   {
-    "arabic": "آخِرَة",
+    "arabic": "الْآخِرَةُ",
     "translation": "вечная жизнь, будущий мир",
-    "translit": "Ахира",
+    "translit": "аль-Ахира",
     "freq": "~115 раз",
     "category": "существительные",
     "notes": "وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ — «А последняя жизнь лучше и долговечнее»",
     "audio": "audio/word_w_118_noun.mp3",
     "id": "w_118_noun",
     "coverageWeight": 0.02,
-    "ayahRef": "87:17"
+    "ayahRef": "87:17",
+    "secondaryForm": "без артикля: آخِرَة"
   },
   {
     "arabic": "شَمْس",
@@ -1452,16 +1463,17 @@
     "ayahRef": "92:1"
   },
   {
-    "arabic": "نَهَار",
+    "arabic": "نَهَارًا",
     "translation": "день, светлое время суток",
-    "translit": "Нахар",
+    "translit": "Нахаран",
     "freq": "~57 раз",
     "category": "существительные",
     "notes": "وَالنَّهَارِ إِذَا جَلَّاهَا — «Клянусь днём, когда он делает его ясным!»",
     "audio": "audio/word_w_122_noun.mp3",
     "id": "w_122_noun",
-    "coverageWeight": 0.07,
-    "ayahRef": "91:3"
+    "coverageWeight": 0.02,
+    "ayahRef": "10:50",
+    "secondaryForm": "основа: نَهَار"
   },
   {
     "arabic": "مَاء",
@@ -1476,28 +1488,30 @@
     "ayahRef": "21:30"
   },
   {
-    "arabic": "عَبْد / عِبَاد",
+    "arabic": "عَبْد",
     "translation": "раб, рабы (служители)",
-    "translit": "ʻАбд / ʻИбад",
+    "translit": "ʻАбд",
     "freq": "~140 раз",
     "category": "существительные",
     "notes": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ — «Пречист Тот, Кто перенёс ночью Своего раба»",
     "audio": "audio/word_w_124_noun.mp3",
     "id": "w_124_noun",
-    "coverageWeight": 0.04,
-    "ayahRef": "17:1"
+    "coverageWeight": 0.02,
+    "ayahRef": "17:1",
+    "secondaryForm": "мн. ч.: عِبَاد"
   },
   {
-    "arabic": "مَلَك / مَلَائِكَة",
+    "arabic": "مَلَك",
     "translation": "ангел, ангелы",
-    "translit": "Маляк / Маляика",
+    "translit": "Маляк",
     "freq": "~88 раз",
     "category": "существительные",
     "notes": "تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا — «В неё нисходят ангелы и Дух»",
     "audio": "audio/word_w_125_noun.mp3",
     "id": "w_125_noun",
     "coverageWeight": 0.08,
-    "ayahRef": "97:4"
+    "ayahRef": "97:4",
+    "secondaryForm": "мн. ч.: مَلَائِكَة"
   },
   {
     "arabic": "شَرّ",
@@ -1596,64 +1610,69 @@
     "ayahRef": "91:9"
   },
   {
-    "arabic": "كَفَرَ / كَفَرُوا",
-    "translation": "не уверовал / отвергли веру",
-    "translit": "кафара / кафару",
+    "arabic": "كَفَرُوا",
+    "translation": "отвергли веру",
+    "translit": "кафару",
     "freq": "~289 раз",
     "category": "глаголы",
     "notes": "إِنَّ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ — «Воистину, те из людей Писания, которые не уверовали»",
     "audio": "audio/word_w_134_vrb.mp3",
     "id": "w_134_vrb",
-    "coverageWeight": 0.3,
-    "ayahRef": "98:1"
+    "coverageWeight": 0.25,
+    "ayahRef": "98:1",
+    "secondaryForm": "основа: كَفَرَ"
   },
   {
-    "arabic": "سَبَّحَ / سَبِّحْ",
-    "translation": "восславил / восславь",
-    "translit": "саббаха / саббих",
+    "arabic": "سَبِّحْ",
+    "translation": "восславь",
+    "translit": "саббих",
     "freq": "~42 раза",
     "category": "глаголы",
     "notes": "سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى — «Восславь имя своего Господа Всевышнего»",
     "audio": "audio/word_w_135_vrb.mp3",
     "id": "w_135_vrb",
-    "coverageWeight": 0.04,
-    "ayahRef": "87:1"
+    "coverageWeight": 0.02,
+    "ayahRef": "87:1",
+    "secondaryForm": "основа: سَبَّحَ"
   },
   {
-    "arabic": "صَلَّى / فَصَلِّ",
-    "translation": "молился / совершай намаз",
-    "translit": "салля / фасалли",
+    "arabic": "فَصَلِّ",
+    "translation": "совершай намаз",
+    "translit": "фасалли",
     "freq": "~12 раз",
     "category": "глаголы",
     "notes": "فَصَلِّ لِرَبِّكَ وَانْحَرْ — «Молись своему Господу и жертвуй»",
     "audio": "audio/word_w_136_vrb.mp3",
     "id": "w_136_vrb",
     "coverageWeight": 0.02,
-    "ayahRef": "108:2"
+    "ayahRef": "108:2",
+    "secondaryForm": "основа: صَلَّى"
   },
   {
-    "arabic": "أَطْعَمَ",
-    "translation": "он накормил",
-    "translit": "атʻама",
+    "arabic": "أَطْعَمَهُمْ",
+    "translation": "он накормил их",
+    "translit": "атʻамахум",
     "freq": "~13 раз",
     "category": "глаголы",
     "notes": "الَّذِي أَطْعَمَهُم مِّن جُوعٍ — «Тот, Кто накормил их после голода»",
     "audio": "audio/word_w_137_vrb.mp3",
     "id": "w_137_vrb",
     "coverageWeight": 0.02,
-    "ayahRef": "106:4"
+    "ayahRef": "106:4",
+    "secondaryForm": "основа: أَطْعَمَ"
   },
   {
-    "arabic": "صَلَاة / الصَّلَوٰة",
+    "arabic": "الصَّلَوٰة",
     "translation": "молитва, намаз",
-    "translit": "Салят",
+    "translit": "ас-Салят",
     "freq": "~83 раза",
     "category": "существительные",
     "notes": "وَيُقِيمُوا الصَّلَاةَ — «…и совершали намаз»",
     "audio": "audio/word_w_138_noun.mp3",
     "id": "w_138_noun",
     "coverageWeight": 0.09,
-    "ayahRef": "98:5"
+    "ayahRef": "98:5",
+    "secondaryForm": "обычн.: صَلَاة"
   },
   {
     "arabic": "سَبِيل",
@@ -1692,16 +1711,17 @@
     "ayahRef": "95:6"
   },
   {
-    "arabic": "مُؤْمِن / مُؤْمِنُون",
-    "translation": "верующий / верующие",
-    "translit": "Му’мин / Му’минун",
+    "arabic": "مُؤْمِن",
+    "translation": "верующий",
+    "translit": "Му’мин",
     "freq": "~202 раза",
     "category": "существительные",
     "notes": "إِنَّ الَّذِينَ فَتَنُوا الْمُؤْمِنِينَ — «Воистину, те, кто подвергал верующих гонениям»",
     "audio": "audio/word_w_142_noun.mp3",
     "id": "w_142_noun",
-    "coverageWeight": 0.06,
-    "ayahRef": "85:10"
+    "coverageWeight": 0.02,
+    "ayahRef": "85:10",
+    "secondaryForm": "мн. ч.: مُؤْمِنُون"
   },
   {
     "arabic": "سُبْحَانَ اللَّهِ",
