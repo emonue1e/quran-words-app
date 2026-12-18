@@ -2,13 +2,18 @@ const DEPRECATED_CACHES = ['quran-data-v2', 'local-audio-v3'];
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(
+    Promise.all([
+      caches.keys(),
+      self.clients.matchAll({ type: 'window', includeUncontrolled: true }),
+    ]).then(([keys, clients]) => {
+      // Old tabs can still read these caches through their previous service worker.
+      if (clients.length > 0) return;
+      return Promise.all(
         keys
           .filter((key) => DEPRECATED_CACHES.includes(key))
           .map((key) => caches.delete(key)),
-      ),
-    ),
+      );
+    }),
   );
 });
 
