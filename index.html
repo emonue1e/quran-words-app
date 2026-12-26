@@ -14,21 +14,21 @@
       name="description"
       content="Коран (Мусхаф, Таджвид, Тафсир ас-Саади), поаятный Хифз с интервальным повторением, частотный словарь и 99 имён Аллаха."
     />
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f3eb" />
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1016" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f4ee" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141517" />
     <meta name="color-scheme" content="light dark" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="КоранХифз" />
+    <meta name="apple-mobile-web-app-title" content="Sirat" />
     <link rel="canonical" href="https://emonue1e.github.io/quran-words-app/" />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
     <link rel="preload" href="./fonts/hafs.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" href="./fonts/surah_names.woff2" as="font" type="font/woff2" crossorigin />
-    <title>Коран · Хифз · Словарь · 99 Имён</title>
+    <title>Sirat</title>
     <style>
-      /* Zero-JS cold-start splash shell: bridges LaunchScreen (#0b1016) → WKWebView first
+      /* Zero-JS cold-start splash shell: bridges LaunchScreen (#141517) → WKWebView first
          paint → React mount with no black/white flash. Replaced by React on first render. */
       #coldstart-splash {
         position: fixed;
@@ -38,50 +38,58 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 0.85rem;
-        background: #0b1016;
-        color: #f3efe6;
+        gap: 0.75rem;
+        background: #141517;
+        color: #f2f3f5;
         font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
         -webkit-user-select: none;
         user-select: none;
       }
-      #coldstart-splash .coldstart-title {
-        font-size: 28px;
-        font-weight: 600;
-        letter-spacing: 0.01em;
+      #coldstart-splash .coldstart-arabic {
+        font-size: 40px;
+        font-weight: 400;
+        line-height: 1.3;
+      }
+      #coldstart-splash .coldstart-rule {
+        width: 40px;
+        height: 1px;
+        background: rgba(214, 168, 83, 0.55);
       }
       #coldstart-splash .coldstart-subtitle {
-        font-size: 15px;
-        color: #9aa5b1;
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        color: #989da6;
       }
-      /* Respect light data-themes (dark/oled keep the #0b1016 cold-start surface) */
+      /* Respect light data-themes (dark/oled keep the #141517 cold-start surface) */
       html[data-theme='light'] #coldstart-splash {
-        background: #f7f3eb;
+        background: #f7f4ee;
         color: #1c1914;
       }
       html[data-theme='light'] #coldstart-splash .coldstart-subtitle {
-        color: #6b7280;
+        color: #665d4f;
       }
       html[data-theme='parchment'] #coldstart-splash {
         background: #f2ead9;
         color: #271e12;
       }
       html[data-theme='parchment'] #coldstart-splash .coldstart-subtitle {
-        color: #7a6a4f;
+        color: #5f4f39;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-ODa2MR7B.js"></script>
+    <script type="module" crossorigin src="./assets/index-vy87X17l.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/react-vendor-CycvGi9z.js">
     <link rel="modulepreload" crossorigin href="./assets/storage-3fiotb5A.js">
     <link rel="modulepreload" crossorigin href="./assets/glisse-DGsGICXp.js">
     <link rel="modulepreload" crossorigin href="./assets/icons-CYve3OkV.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BXduV2z_.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-ABD0KVqD.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="root">
       <div id="coldstart-splash" aria-hidden="true">
-        <div class="coldstart-title">Коран · Хифз</div>
-        <div class="coldstart-subtitle" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+        <div class="coldstart-arabic" lang="ar" dir="rtl">القرآن</div>
+        <div class="coldstart-rule"></div>
+        <div class="coldstart-subtitle">Sirat</div>
       </div>
     </div>
   </body>
